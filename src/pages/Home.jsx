@@ -9,7 +9,7 @@ function Home() {
     <div className="home-page">
       <section className="hero">
         <div className="hero-content">
-          <h1>Welcome to <span className="highlight">ShopKart</span></h1>
+          <h1>Welcome  <span className="highlight">ShopKart</span></h1>
           <p className="hero-subtitle">
             Discover amazing products at unbeatable prices. 
             Your one-stop destination for all your shopping needs.
